@@ -1,0 +1,344 @@
+/* 
+
+------------- TYPOGRAPHY -------------
+ 
+FONT SIZES
+14PX / 20PX
+
+FONT WEIGHTS
+400 / 700
+
+FONT FAMILY
+Poppins
+
+------------- COLORS -------------
+green: #108a00;
+
+GRAY
+Tint: rgb(20, 20, 20);
+Shade: rgb(170, 170, 170);
+White: #fff; 
+Black: #000;
+
+------------- BORDER RADIUS -------------
+
+7px / 10px
+
+------------- SPACING SYSTEM -------------
+
+5px / 10px / 15px / 20px / 25px / 30px / 40px / 50px / 60px / 70px / 80px / 90px / 100px / 125px / 150px / 200px / 250px / 300px /400px /500px 
+
+*/
+
+
+/* ---------- GLOBAL STYLES ---------- */
+
+:root {
+  /* FONT SIZES */
+  --text-sm: 1.4rem;
+  --text-md: 2rem;
+
+  /* FONT WEIGHT */
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+
+  /* FONT FAMILY */
+  --font-family: "poppins", sans-serif;
+
+  /* COLORS */
+  --green: #108a00;
+  --grey-Tint: rgb(20, 20, 20);
+  --grey-Shade: rgb(170, 170, 170);
+  --white: #fff;
+  --black: #000;
+
+  /* MISCELLANEOUS */
+  --nav-height: 64px;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  /* 10px / 16px = 62.5% */
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* --- COMPONENTS --- */
+
+.btn {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn-green:link,
+.btn-green:visited {
+  background-color: var(--green);
+  color: #fff;
+  transition: background-color .4s ease;
+}
+
+.btn-green:hover,
+.btn-green:active {
+  filter: brightness(1.3);
+}
+
+.btn-transparent:link,
+.btn-transparent:visited {
+  color: #000;
+}
+
+.btn-transparent:hover,
+.btn-transparent:active {
+  color: #000;
+}
+
+/* -------------------------- SECTIONS -------------------------- */
+
+/* -------- HEADER -------- */
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-height);
+  padding: 0 24px;
+  border-bottom: 1px solid rgb(220, 220, 220);
+}
+
+
+/* -------- NAVIGATION -------- */
+
+nav {
+  display: flex;
+  align-items: center;
+  /* flex: 0 1 720px; */
+}
+
+.menu-wrapper {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.menu-icon {
+  width: 35px;
+  height: 30px;
+}
+
+.heading-wrapper {
+  margin-right: 40px;
+  cursor: pointer;
+}
+
+.heading-text {
+  color: var(--black);
+  font-size: var(--text-md);
+}
+
+.button-section {
+  display: flex;
+  justify-content: space-between;
+  /* flex: 1; */
+  width: 600px;
+}
+
+.button-section button {
+  background-color: transparent;
+  padding: 0 5px;
+  border: none;
+  outline: none;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.button-animation {
+  display: flex;
+  align-items: center;
+}
+
+.animation1 {
+  margin-right: 5px;
+}
+
+.animation-icon {
+  margin-left: 7.5px;
+}
+
+/* ANIMATION */
+
+
+.button-animation span {
+  display: inline-block;
+  transition: opacity 400ms ease, filter 400ms ease, transform 400ms ease;
+}
+
+.button-animation:not(:hover) span {
+  opacity: 0;
+  filter: blur(4px);
+  transform: translateX(10px);
+}
+
+.button-animation:hover {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateX(0);
+}
+
+.button-animation:hover .animation1,
+.button-animation:not(:hover) .animation8 {
+  transition-delay: 50ms;
+}
+
+.button-animation:hover .animation2,
+.button-animation:not(:hover) .animation7 {
+  transition-delay: 100ms;
+}
+
+.button-animation:hover .animation3,
+.button-animation:not(:hover) .animation6 {
+  transition-delay: 150ms;
+}
+
+.button-animation:hover .animation4,
+.button-animation:not(:hover) .animation5 {
+  transition-delay: 200ms;
+}
+
+.button-animation:hover .animation5,
+.button-animation:not(:hover) .animation4 {
+  transition-delay: 250ms;
+}
+
+.button-animation:hover .animation6,
+.button-animation:not(:hover) .animation3 {
+  transition-delay: 300ms;
+}
+
+.button-animation:hover .animation7,
+.button-animation:not(:hover) .animation2 {
+  transition-delay: 350ms;
+}
+
+.button-animation:hover .animation8,
+.button-animation:not(:hover) .animation1 {
+  transition-delay: 400ms;
+}
+
+/* ----- HEADER RIGHT SECTION ----- */
+
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 30px;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 0 1 380px;
+  border: 1px solid var(--grey-Shade);
+  border-radius: 7px;
+}
+
+.search-left {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  border-radius: 7px;
+}
+
+.search-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  width: 40px;
+  height: 40px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.search-input-wrapper {
+  flex: 1;
+}
+
+.search-input {
+  width: 100%;
+  height: 40px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  padding-right: 10px;
+}
+
+.right-border {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  width: 1px;
+  height: 24px;
+  background-color: var(--grey-Shade);
+}
+
+/* 
+.search-left::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  right: 0;
+  width: 1px;
+  height: 24px;
+  background-color: rgb(170, 170, 170);
+} */
+
+.search-left:focus-within .right-border,
+.search-left:hover .right-border {
+  display: none;
+}
+
+.search-left:focus-within,
+.search-left:hover {
+  outline: 3px solid var(--grey-Tint);
+  outline-offset: -1px;
+  z-index: 1;
+}
+
+.search-right {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 15px;
+  border-radius: 7px;
+}
+
+.search-right:focus-within,
+.search-right:hover {
+  outline: 3px solid var(--grey-Tint);
+  outline-offset: -1px;
+  z-index: 1;
+}
+
+.sm-screen-btn {
+  display: none;
+}

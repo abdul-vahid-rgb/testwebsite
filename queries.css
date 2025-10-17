@@ -1,0 +1,52 @@
+@media (max-width: 75.5rem) {
+  /* 75.5rem = 1208px */
+
+  .search-wrapper {
+    display: none;
+  }
+
+  .sm-screen-btn {
+    display: flex;
+  }
+
+  .header-right {
+    gap: 5px;
+  }
+}
+
+@media (max-width: 65rem) {
+  /* 65rem = 1240px */
+
+  .button-section,
+  .login-btn {
+    display: none;
+  }
+
+  .btn-green:link,
+  .btn-green:visited {
+    background-color: transparent;
+    color: #000;
+    transition: background-color .4s ease;
+  }
+
+  .btn-green:hover,
+.btn-green:active {
+  filter: brightness(1);
+}
+
+  header {
+    padding: 0 10px;
+  }
+
+  .sm-screen-btn {
+    order: 1;
+  }
+
+  .heading-wrapper {
+    margin-right: 0px;
+  }
+
+  .header-right {
+    margin-left: 0px;
+  }
+}
